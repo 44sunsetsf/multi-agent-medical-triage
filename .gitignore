@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+loadtest_venv/
+
+# 压测/评测产物（含真实调用记录，不入库）
+loadtest/results/
+
+# 环境变量（含敏感信息）
+.env
+.env.example.env
+
+# 个人准备材料（简历/面试/答辩 PDF，非项目文档）
+project readme/
+
+# 本地 Claude Code 工具配置
+.claude/
+
+# 数据目录
+data/
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker 构建产物
+build-image*.sh
+
+# ChromaDB 本地数据
+*.sqlite3
+
+# 备份文件
+*~
+*.bak
+docker-compose(1).yml
