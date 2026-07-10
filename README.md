@@ -1,11 +1,3 @@
-<div align="right">
-
-[English](#en) | [中文](#zh)
-
-</div>
-
-<a id="en"></a>
-
 # EchoMind · Multi-Agent Intelligent Triage System
 
 EchoMind is a multi-agent intelligent triage / customer-service system built on Anthropic Claude (compatible with same-protocol models such as DeepSeek). It first identifies user intent and urgency, then dynamically routes the conversation to a specialized agent (general inquiry, symptom triage, or billing & after-sales), combining retrieval-augmented generation, short/long-term memory, and real-time monitoring for a continuously improvable conversational service.
@@ -128,9 +120,10 @@ Copy `.env.example` to `.env` and fill in as needed. Key settings include:
 
 > ⚠️ `.env` is excluded via `.gitignore` — never commit real credentials to the repo.
 
----
+<details>
+<summary><b>🇨🇳 中文版本（点击展开）</b></summary>
 
-<a id="zh"></a>
+<br>
 
 # EchoMind · 多 Agent 智能分诊系统
 
@@ -253,3 +246,5 @@ python api/main.py --cli
 - `EVAL_BASELINE_PATH`：评测基线数据路径
 
 > ⚠️ `.env` 已在 `.gitignore` 中排除，请勿将真实密钥提交到仓库。
+
+</details>
